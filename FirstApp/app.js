@@ -1,7 +1,11 @@
-function sayHello(name) {
-    console.log(`Hello ` + name)
-}
+// function sayHello(name) {
+//     console.log(`Hello ` + name)
+// }
 
-sayHello(`Onur`) // run on cmd with node app.js
+// sayHello(`Onur`) // run on cmd with node app.js
 
-console.log(module)
+// console.log(module)
+
+const log = require(`./logger`)
+
+log(`Message`)
