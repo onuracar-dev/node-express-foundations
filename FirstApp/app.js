@@ -16,10 +16,17 @@
 
 // console.log(pathObj);
 
-const os = require(`os`);
+// const os = require(`os`);
 
-let totalMemory = os.totalmem();
-let freeMemory = os.freemem();
+// let totalMemory = os.totalmem();
+// let freeMemory = os.freemem();
 
-console.log(`Total Memory : ${totalMemory}`);
-console.log(`Free Memory ${freeMemory}`);
+// console.log(`Total Memory : ${totalMemory}`);
+// console.log(`Free Memory ${freeMemory}`);
+
+const fs = require(`fs`)
+
+fs.readdir(`./`, function(err, files){          // Its read the -- ./ -- section if you write there something wrong you`ll get err
+    if (err) console.log(`Error : ${err}`)
+    else console.log(`Files : ${files}`)
+})
