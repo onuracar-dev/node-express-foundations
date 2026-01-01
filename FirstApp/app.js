@@ -6,12 +6,20 @@
 
 // console.log(module)
 
-const log = require(`./logger`)
+// const log = require(`./logger`)
 
-log(`Message`)
+// log(`Message`)
 
-const path = require(`path`)
+// const path = require(`path`)
 
-const pathObj = path.parse(__filename);
+// const pathObj = path.parse(__filename);
 
-console.log(pathObj);
+// console.log(pathObj);
+
+const os = require(`os`);
+
+let totalMemory = os.totalmem();
+let freeMemory = os.freemem();
+
+console.log(`Total Memory : ${totalMemory}`);
+console.log(`Free Memory ${freeMemory}`);
