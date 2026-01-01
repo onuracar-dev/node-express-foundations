@@ -31,15 +31,31 @@
 //     else console.log(`Files : ${files}`)
 // })
 
+// const EventEmitter = require(`events`);
+// const emitter = new EventEmitter();
+
+// //register a listener 
+
+// emitter.on(`messageLogged`, function(){
+//     console.log(`Listener called`)
+// });
+
+// //raise an event
+
+// emitter.emit(`messageLogged`);
+
+
+// -------------- ARG --------------
+
 const EventEmitter = require(`events`);
 const emitter = new EventEmitter();
 
 //register a listener 
 
-emitter.on(`messageLogged`, function(){
-    console.log(`Listener called`)
+emitter.on(`messageLogged`, (arg)=> {
+    console.log(`Listener called`, arg)
 });
 
 //raise an event
 
-emitter.emit(`messageLogged`);
+emitter.emit(`messageLogged`, {id:1, url: `http://` });
