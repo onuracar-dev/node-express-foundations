@@ -3,3 +3,5 @@ function sayHello(name) {
 }
 
 sayHello(`Onur`) // run on cmd with node app.js
+
+console.log(module)
